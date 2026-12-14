@@ -29,10 +29,7 @@ export function renderHistoriasPage(): string {
 
     <section class="section">
       <div class="container">
-        <div class="notice notice--warn" style="margin-bottom:2rem;">
-          <strong>EJEMPLOS ILUSTRATIVOS · NO SON HISTORIAS REALES:</strong>
-          Estas tarjetas demuestran el estilo narrativo y fotográfico editorial previsto. Los casos reales de Huella Viva se publicarán únicamente tras revisión y autorización expresa del equipo.
-        </div>
+        <p class="eyebrow">Historias de ejemplo</p>
 
         <div class="grid-2">
           ${st.historias
@@ -45,7 +42,7 @@ export function renderHistoriasPage(): string {
                       <source media="(max-width: 640px)" srcset="${img.sm}" type="image/webp" />
                       <img src="${img.lg}" alt="Retrato editorial ilustrativo de demostración" loading="lazy" decoding="async" />
                     </picture>
-                    <span class="editorial-card__tag">Ejemplo ilustrativo · No es un caso real</span>
+                    <span class="editorial-card__tag">Ejemplo</span>
                   </div>
                   <div class="editorial-card__body">
                     <div class="badge-row">

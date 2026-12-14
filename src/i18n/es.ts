@@ -76,8 +76,8 @@ export const ES: PreviewDictionary = {
     nota_revision: 'Idioma principal de vista previa preliminar.'
   },
   previewBanner: {
-    badge: 'Vista previa preliminar',
-    text: 'Versión preliminar de demostración. Plataforma en desarrollo, pendiente de validación institucional. Los ejemplos ilustrativos no representan registros reales.',
+    badge: 'Vista previa',
+    text: 'Explora la propuesta de Huella Viva.',
     simLink: 'Simulación Maggie →'
   },
   nav: {
@@ -138,8 +138,8 @@ export const ES: PreviewDictionary = {
     weltwaertsLinkLabel: 'Plaza 224066 en el portal weltwärts'
   },
   footer: {
-    about: 'Versión preliminar de demostración pública (solo prototipo ilustrativo) diseñada para presentar la plataforma a los responsables de Huella Viva Baños.',
-    provisional: 'Identidad visual, lema y ejemplos ilustrativos provisionales — pendientes de validación institucional.',
+    about: 'Conoce nuestra labor y las formas de colaborar.',
+    provisional: 'Baños de Agua Santa, Ecuador.',
     rightsNote: 'Sin donaciones activas, sin datos personales ni acceso a administración real. Investigación abierta y sitio definitivo bloqueado hasta aprobación.'
   }
 };

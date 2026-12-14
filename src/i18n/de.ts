@@ -8,8 +8,8 @@ export const DE: PreviewDictionary = {
     nota_revision: 'Vorläufige deutsche Vorschau-Übersetzung — vorbehaltlich redaktioneller Prüfung.'
   },
   previewBanner: {
-    badge: 'Vorläufige Vorschau',
-    text: 'Vorläufige Demonstrationsversion. Plattform in Entwicklung, institutionelle Freigabe ausstehend. Beispielinhalte stellen keine realen Einträge dar.',
+    badge: 'Vorschau',
+    text: 'Entdecke den Entwurf von Huella Viva.',
     simLink: 'Simulation Maggie →'
   },
   nav: {
@@ -70,8 +70,8 @@ export const DE: PreviewDictionary = {
     weltwaertsLinkLabel: 'Einsatzplatz 224066 im weltwärts-Portal'
   },
   footer: {
-    about: 'Vorläufiger Demonstrations-Prototyp zur internen Abstimmung mit Huella Viva Baños.',
-    provisional: 'Vorläufige visuelle Identität, Leitspruch und synthetische Beispiele — Freigabe ausstehend.',
+    about: 'Entdecke unsere Arbeit und Möglichkeiten zu helfen.',
+    provisional: 'Baños de Agua Santa, Ecuador.',
     rightsNote: 'Keine aktiven Spenden, keine personenbezogenen Daten, kein echter Verwaltungszugang.'
   }
 };

@@ -30,38 +30,35 @@ export function renderTransparenciaPage(): string {
 
     <section class="section">
       <div class="container">
-        <div class="notice notice--warn" style="margin-bottom:1.75rem;">
-          <strong>EJEMPLO ILUSTRATIVO · CIFRAS FICTICIAS:</strong>
-          Los valores siguientes provienen exclusivamente de la simulación temporal de demostración y <strong>no representan ingresos ni gastos reales de Huella Viva</strong>. La ausencia de informes públicos previos no implica irregularidad alguna.
-        </div>
+        <p class="eyebrow">Informe de ejemplo</p>
 
         ${
           latest
             ? `
             <div class="grid-3" style="margin-bottom:2rem;">
               <article class="kpi card--demo-watermark">
-                <span class="demo-ribbon" style="margin-bottom:0.5rem;">Ejemplo ficticio (${escapeHtml(latest.periodo)})</span>
+                <span class="demo-ribbon" style="margin-bottom:0.5rem;">Período de ejemplo (${escapeHtml(latest.periodo)})</span>
                 <div class="kpi__value">USD ${latest.ingresos_usd.toFixed(2)}</div>
-                <div class="kpi__label">Ingresos ilustrativos simulados</div>
+                <div class="kpi__label">Ingresos</div>
                 <p class="kpi__note">Aportes agrupados sin exponer identidad personal.</p>
               </article>
               <article class="kpi card--demo-watermark">
-                <span class="demo-ribbon" style="margin-bottom:0.5rem;">Ejemplo ficticio (${escapeHtml(latest.periodo)})</span>
+                <span class="demo-ribbon" style="margin-bottom:0.5rem;">Período de ejemplo (${escapeHtml(latest.periodo)})</span>
                 <div class="kpi__value">USD ${latest.gastos_usd.toFixed(2)}</div>
-                <div class="kpi__label">Gastos ilustrativos simulados</div>
+                <div class="kpi__label">Gastos</div>
                 <p class="kpi__note">Clasificados por áreas de bienestar animal.</p>
               </article>
               <article class="kpi card--demo-watermark">
-                <span class="demo-ribbon" style="margin-bottom:0.5rem;">Ejemplo ficticio (${escapeHtml(latest.periodo)})</span>
+                <span class="demo-ribbon" style="margin-bottom:0.5rem;">Período de ejemplo (${escapeHtml(latest.periodo)})</span>
                 <div class="kpi__value">USD ${(latest.ingresos_usd - latest.gastos_usd).toFixed(2)}</div>
-                <div class="kpi__label">Saldo ilustrativo del período</div>
+                <div class="kpi__label">Saldo del período</div>
                 <p class="kpi__note">Actualizado automáticamente desde la simulación.</p>
               </article>
             </div>
 
             <div class="grid-2" style="margin-bottom:2rem;">
               <article class="card card--demo-watermark">
-                <span class="demo-ribbon" style="align-self:flex-start;">Gráfico ilustrativo · Cifras ficticias</span>
+                <span class="demo-ribbon" style="align-self:flex-start;">Distribución mensual</span>
                 <h2 style="font-size:1.55rem;">Distribución de gastos (${escapeHtml(latest.periodo)})</h2>
                 ${
                   catEntries.length === 0
@@ -85,19 +82,19 @@ export function renderTransparenciaPage(): string {
               </article>
 
               <article class="card">
-                <span class="badge badge--info" style="align-self:flex-start;">Resumen cualitativo ilustrativo</span>
+                <span class="badge badge--info" style="align-self:flex-start;">Resumen mensual</span>
                 <h2 style="font-size:1.55rem;">Donaciones en especie y trazabilidad</h2>
                 <p><strong>Donaciones en especie (ejemplo):</strong> ${escapeHtml(latest.donaciones_especie_resumen)}</p>
-                <p><strong>Indicadores de sesión:</strong> ${latest.animales_simulados} animales ilustrativos · ${latest.esterilizaciones_simuladas} con esterilización marcada · ${latest.adopciones_simuladas} adopciones simuladas.</p>
+                <p><strong>Indicadores de sesión:</strong> ${latest.animales_simulados} animales · ${latest.esterilizaciones_simuladas} con esterilización marcada · ${latest.adopciones_simuladas} adopciones.</p>
                 <p style="font-size:0.84rem;color:var(--ink-muted);margin:0;">
-                  En el sitio definitivo solo se publicarán informes aprobados expresamente por Huella Viva.
+                  Cada aporte cuenta.
                 </p>
               </article>
             </div>`
             : ''
         }
 
-        <h2 style="font-size:1.55rem;margin-bottom:0.85rem;">Informes ilustrativos en esta sesión</h2>
+        <h2 style="font-size:1.55rem;margin-bottom:0.85rem;">Informes de ejemplo</h2>
         <div class="table-wrap">
           <table>
             <thead>
@@ -118,7 +115,7 @@ export function renderTransparenciaPage(): string {
                     <td>${escapeHtml(r.titulo)}</td>
                     <td>USD ${r.ingresos_usd.toFixed(2)}</td>
                     <td>USD ${r.gastos_usd.toFixed(2)}</td>
-                    <td><span class="badge badge--warn">Ilustrativo (no real)</span></td>
+                    <td><span class="badge badge--warn">Ejemplo</span></td>
                   </tr>`
                 )
                 .join('')}

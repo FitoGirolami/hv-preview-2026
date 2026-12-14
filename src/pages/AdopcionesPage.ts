@@ -41,17 +41,14 @@ export function renderAdopcionesPage(filters: AdoptionFilters): string {
         <span class="eyebrow">Adopción responsable · Catálogo demostrativo</span>
         <h1>Encuentra un vínculo para toda la vida</h1>
         <p class="lead">
-          Explora cómo presentaremos cada ficha individual con fotografía protagonista, historia y estado sanitario validado. Todas las fichas visibles aquí son <strong>ejemplos ilustrativos sintéticos</strong>.
+          Conoce a los animales a través de sus fichas, historias y características.
         </p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="notice notice--warn" style="margin-bottom:1.75rem;">
-          <strong>EJEMPLOS ILUSTRATIVOS · NO SON CASOS REALES:</strong>
-          El catálogo definitivo se publicará únicamente cuando Huella Viva valide su censo actual y autorice las fotografías originales de cada animal. En esta vista previa ningún formulario recopila datos personales.
-        </div>
+        <p class="eyebrow">Catálogo de ejemplo</p>
 
         <form class="filter-bar" id="adoption-filter-form" aria-label="Filtros del catálogo ilustrativo">
           <div class="field">
@@ -94,7 +91,7 @@ export function renderAdopcionesPage(filters: AdoptionFilters): string {
             ? `
             <article class="card" style="margin-bottom:2.25rem;padding:clamp(1.4rem,3vw,2.25rem);border-color:var(--turquoise);">
               <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem;margin-bottom:0.5rem;">
-                <span class="demo-ribbon">Ficha ilustrativa · No es un animal real</span>
+                <span class="demo-ribbon">Ficha de ejemplo</span>
                 <button type="button" class="btn btn--subtle btn--sm" data-close-animal>Cerrar ficha</button>
               </div>
               <div class="grid-2" style="align-items:start;gap:2rem;">
@@ -103,7 +100,7 @@ export function renderAdopcionesPage(filters: AdoptionFilters): string {
                     selected.fotografia_preview
                       ? `<figure class="photo-figure">
                            <img class="photo-figure__img" src="${escapeHtml(selected.fotografia_preview)}" alt="Retrato ilustrativo de demostración" loading="lazy" decoding="async" />
-                           <figcaption class="photo-figure__cap">Retrato ilustrativo de dirección artística · Reservado para fotografía real autorizada.</figcaption>
+                           <figcaption class="photo-figure__cap">Imagen de referencia</figcaption>
                          </figure>`
                       : `<div class="animal-photo" style="display:grid;place-items:center;padding:1.5rem;text-align:center;color:var(--ink-muted);font-size:0.86rem;">
                            Espacio reservado para fotografía autorizada de Huella Viva
@@ -157,7 +154,7 @@ export function renderAdopcionesPage(filters: AdoptionFilters): string {
 
                   <div class="notice notice--info" style="margin:0;">
                     <strong>Solicitud de adopción deshabilitada en vista previa:</strong>
-                    Por protección de datos personales, esta demostración pública no recopila ni transmite solicitudes. El botón de contacto autorizado se activará tras la aprobación institucional de Huella Viva.
+                    Contacto disponible próximamente.
                   </div>
                 </div>
               </div>
@@ -180,7 +177,7 @@ export function renderAdopcionesPage(filters: AdoptionFilters): string {
                             : `<div style="height:100%;display:grid;place-items:center;padding:1.25rem;text-align:center;color:var(--ink-muted);font-size:0.82rem;">Espacio para fotografía autorizada</div>`
                         }
                         <span class="animal-card__status">${escapeHtml(STATUS_LABELS[a.estado_adopcion])}</span>
-                        <span class="animal-card__demo-cap">Ejemplo ilustrativo · No es un caso real</span>
+                        <span class="animal-card__demo-cap">Ejemplo</span>
                       </div>
                       <div class="animal-card__body">
                         <h3 style="margin:0;">${escapeHtml(a.nombre)}</h3>

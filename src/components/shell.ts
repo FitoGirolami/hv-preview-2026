@@ -161,7 +161,7 @@ export function renderShell(currentPath: string, locale: Locale, mainHtml: strin
           </div>
         </div>
         <div class="footer-bottom">
-          <div>Baños de Agua Santa, Tungurahua, Ecuador · Propuesta visual y editorial preliminar (pendiente de aprobación institucional)</div>
+          <div>Baños de Agua Santa, Tungurahua, Ecuador</div>
           <div>${escapeHtml(t.footer.rightsNote)}</div>
         </div>
       </div>

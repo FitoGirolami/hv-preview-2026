@@ -95,7 +95,7 @@ export function renderHomePage(locale: Locale): string {
             <p class="lead">${escapeHtml(t.hero.lead)}</p>
             <div class="motto-band">
               <p>«Respeto y amor por todos los animales.»</p>
-              <span style="font-size:0.8rem;color:var(--ink-muted);">Referencia identitaria de Huella Viva · Propuesta editorial sujeta a aprobación institucional</span>
+              <span style="font-size:0.8rem;color:var(--ink-muted);">Baños de Agua Santa, Ecuador</span>
             </div>
             <div class="btn-group">
               <a class="btn btn--outline" href="#/quienes-somos">Conocer nuestra identidad</a>
@@ -163,7 +163,7 @@ export function renderHomePage(locale: Locale): string {
         <div class="section-header">
           <span class="eyebrow">Historias que dejan huella</span>
           <h2>Cada historia merece una nueva oportunidad</h2>
-          <p class="lead">Ejemplos editoriales claramente identificados que muestran cómo se compartirán los casos reales una vez validados y autorizados por Huella Viva.</p>
+          <p class="lead">Historias de cuidado, recuperación y nuevas oportunidades.</p>
         </div>
 
         <div class="grid-2">
@@ -177,7 +177,7 @@ export function renderHomePage(locale: Locale): string {
                       <source media="(max-width: 640px)" srcset="${ph.sm}" type="image/webp" />
                       <img src="${ph.img}" alt="Retrato ilustrativo editorial de demostración" loading="lazy" decoding="async" />
                     </picture>
-                    <span class="editorial-card__tag">Ejemplo ilustrativo · No es un caso real</span>
+                    <span class="editorial-card__tag">Ejemplo</span>
                   </div>
                   <div class="editorial-card__body">
                     <span class="badge badge--info" style="align-self:flex-start;">${escapeHtml(ph.name)}</span>
@@ -201,7 +201,7 @@ export function renderHomePage(locale: Locale): string {
           <span class="eyebrow">Nuestro impacto</span>
           <h2>Pequeñas acciones, grandes cambios</h2>
           <p class="lead">
-            Esta sección está diseñada para mostrar indicadores reales consolidados por Huella Viva. Hasta completar la validación institucional, se presentan únicamente mínimos respaldados en fuentes públicas independientes.
+            Conoce los avances del trabajo de Huella Viva y su alcance en la comunidad.
           </p>
         </div>
 
@@ -246,17 +246,17 @@ export function renderHomePage(locale: Locale): string {
           </div>
 
           <div class="card" style="background:rgba(252,251,247,0.08);border-color:rgba(217,201,175,0.28);color:var(--ivory);">
-            <span class="demo-ribbon" style="align-self:flex-start;">Modelo ilustrativo · Cifras ficticias</span>
+            <span class="demo-ribbon" style="align-self:flex-start;">Informe de ejemplo</span>
             <h3 style="margin-bottom:0.25rem;">Estructura del balance mensual</h3>
             ${
               latestReport
                 ? `<p style="margin-bottom:0.5rem;">
-                     Ejemplo de demostración (${escapeHtml(latestReport.periodo)}): ingresos agrupados simulados de <strong>USD ${latestReport.ingresos_usd.toFixed(2)}</strong> y gastos clasificados por atención veterinaria, alimentación e higiene de <strong>USD ${latestReport.gastos_usd.toFixed(2)}</strong>.
+                     Balance de ejemplo (${escapeHtml(latestReport.periodo)}): ingresos agrupados de <strong>USD ${latestReport.ingresos_usd.toFixed(2)}</strong> y gastos clasificados por atención veterinaria, alimentación e higiene de <strong>USD ${latestReport.gastos_usd.toFixed(2)}</strong>.
                    </p>`
                 : ''
             }
             <p style="font-size:0.82rem;color:rgba(245,242,233,0.78);margin:0;">
-              Ningún informe real se publicará sin revisión previa y aprobación expresa de Huella Viva.
+              Un espacio para compartir el destino de cada aporte.
             </p>
           </div>
         </div>
@@ -290,7 +290,7 @@ export function renderHomePage(locale: Locale): string {
             <span class="eyebrow">Participación comunitaria</span>
             <h2>Hay muchas formas de ayudar</h2>
             <p class="lead">
-              Adopción responsable, voluntariado, transporte solidario, apoyo veterinario, difusión educativa y donaciones en especie. En esta vista previa preliminar todas las donaciones económicas reales permanecen deshabilitadas.
+              Adopción responsable, voluntariado, transporte solidario, apoyo veterinario, difusión educativa y donaciones en especie. 
             </p>
           </div>
           <div style="display:flex;flex-wrap:wrap;gap:0.85rem;justify-content:flex-start;">
