@@ -24,7 +24,8 @@ export function createInitialPreviewState(): PreviewSimState {
         esterilizado: true,
         vacunado: true,
         compatibilidad_animales: 'Convive bien con otros perros (ejemplo)',
-        estado_adopcion: 'disponible_adopcion'
+        estado_adopcion: 'disponible_adopcion',
+        fotografia_preview: './assets/illustrative/animal_nube_ilustrativo.webp'
       },
       {
         id: 'SIM-ANI-02',
@@ -39,7 +40,8 @@ export function createInitialPreviewState(): PreviewSimState {
         esterilizado: false,
         vacunado: true,
         compatibilidad_animales: 'En socialización (ejemplo)',
-        estado_adopcion: 'en_recuperacion'
+        estado_adopcion: 'en_recuperacion',
+        fotografia_preview: './assets/illustrative/animal_sol_ilustrativo.webp'
       },
       {
         id: 'SIM-ANI-03',
@@ -54,7 +56,8 @@ export function createInitialPreviewState(): PreviewSimState {
         esterilizado: true,
         vacunado: true,
         compatibilidad_animales: 'Apta para hogares tranquilos (ejemplo)',
-        estado_adopcion: 'disponible_adopcion'
+        estado_adopcion: 'disponible_adopcion',
+        fotografia_preview: './assets/illustrative/animal_brisa_ilustrativo.webp'
       }
     ],
     historias: [

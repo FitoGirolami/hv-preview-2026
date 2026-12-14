@@ -6,12 +6,13 @@ export function renderHistoriaPage(onlyDirect: boolean): string {
   const events = onlyDirect ? VERIFIED_TIMELINE.filter((e) => !e.es_contexto) : VERIFIED_TIMELINE;
 
   return `
-    <section class="page-hero">
+    <section class="page-hero page-hero--photo">
+      <img class="page-hero__bg" src="./assets/illustrative/paisaje_banos_ilustrativo.webp" alt="" loading="eager" decoding="async" />
       <div class="container">
-        <span class="eyebrow">Memoria institucional verificada</span>
+        <span class="eyebrow">Memoria institucional · Baños de Agua Santa</span>
         <h1>Nuestra historia</h1>
         <p class="lead">
-          Cronología construida exclusivamente con acontecimientos respaldados por fuentes documentales públicas. Los hitos fundacionales pendientes de entrevista directa con Maggie permanecen reservados hasta su validación.
+          Un recorrido sereno por los hitos verificados que dan forma al trabajo de Huella Viva, diferenciando siempre el contexto cantonal de las acciones propias de la iniciativa.
         </p>
       </div>
     </section>
@@ -28,7 +29,7 @@ export function renderHistoriaPage(onlyDirect: boolean): string {
             </button>
           </div>
           <span style="font-size:0.82rem;color:var(--ink-muted);margin-left:auto;">
-            Se diferencia el contexto normativo cantonal de las acciones propias de Huella Viva.
+            Corte documental: 14 de diciembre de 2026
           </span>
         </div>
 
@@ -39,25 +40,29 @@ export function renderHistoriaPage(onlyDirect: boolean): string {
               <article class="timeline__item">
                 <span class="timeline__dot ${ev.es_contexto ? 'timeline__dot--context' : ''}" aria-hidden="true"></span>
                 <div class="timeline__date">${escapeHtml(ev.fecha)}</div>
-                <div class="badge-row" style="margin-bottom:0.55rem;">
-                  ${renderEvidenceBadge(ev.evidencia, ev.nivel)}
-                  ${ev.es_contexto ? '<span class="badge badge--neutral">Contexto normativo cantonal</span>' : '<span class="badge badge--ok">Actividad directa documentada</span>'}
-                </div>
-                <h3>${escapeHtml(ev.titulo)}</h3>
+                <h2 style="font-size:1.5rem;margin-bottom:0.5rem;">${escapeHtml(ev.titulo)}</h2>
                 <p>${escapeHtml(ev.descripcion)}</p>
-                ${
-                  ev.nota_metodologica
-                    ? `<p style="font-size:0.82rem;color:var(--ink-muted);margin:0;"><strong>Nota metodológica:</strong> ${escapeHtml(ev.nota_metodologica)}</p>`
-                    : ''
-                }
+                <details class="evidence-details">
+                  <summary>Respaldo documental</summary>
+                  <div class="badge-row" style="margin-bottom:0.35rem;">
+                    ${renderEvidenceBadge(ev.evidencia, ev.nivel)}
+                    ${ev.es_contexto ? '<span class="badge badge--neutral">Contexto normativo cantonal</span>' : '<span class="badge badge--ok">Actividad directa documentada</span>'}
+                  </div>
+                  ${ev.nota_metodologica ? `<p style="margin:0;">${escapeHtml(ev.nota_metodologica)}</p>` : ''}
+                </details>
               </article>`
             )
             .join('')}
         </div>
 
-        <div class="notice notice--info" style="margin-top:2rem;">
-          <strong>Archivo fotográfico histórico y testimonios:</strong>
-          Esta sección incorporará el relato fundacional de Maggie, la fecha exacta de inicio, el archivo fotográfico autorizado y testimonios verificados únicamente tras completar la validación institucional.
+        <div class="notice notice--info" style="margin-top:2.25rem;">
+          <strong>Relato fundacional y archivo fotográfico histórico:</strong>
+          El origen exacto de la iniciativa, los testimonios de su equipo y las fotografías históricas se incorporarán una vez completada la entrevista de validación con Maggie.
+        </div>
+
+        <div class="btn-group">
+          <a class="btn btn--outline" href="#/quienes-somos">Conocer quiénes somos</a>
+          <a class="btn btn--subtle" href="#/que-hacemos">Explorar qué hacemos</a>
         </div>
       </div>
     </section>

@@ -1,7 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Emblema provisional Huella Viva Baños">
-  <rect width="64" height="64" rx="14" fill="#2E4A36"/>
-  <path d="M16 42 C24 30, 32 24, 48 22" fill="none" stroke="#E9DFCE" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M18 46 C27 38, 37 35, 48 36" fill="none" stroke="#B86B4B" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="24" cy="24" r="4" fill="#E9DFCE"/>
-  <path d="M35 19 C38 14, 45 14, 46 20 C43 24, 37 24, 35 19 Z" fill="#6B7E52"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#173D35"/>
+  <path
+    d="M32 50.5C32 50.5 14 38.6 14 25.2C14 18.6 18.9 14 24.9 14C28.3 14 30.8 15.8 32 18.2C33.2 15.8 35.7 14 39.1 14C45.1 14 50 18.6 50 25.2C50 38.6 32 50.5 32 50.5Z"
+    stroke="#F5F2E9"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <ellipse cx="25.3" cy="26.1" rx="2.2" ry="3" transform="rotate(-18 25.3 26.1)" fill="#D9C9AF"/>
+  <ellipse cx="29.7" cy="23.2" rx="2.2" ry="3.1" transform="rotate(-6 29.7 23.2)" fill="#D9C9AF"/>
+  <ellipse cx="34.3" cy="23.2" rx="2.2" ry="3.1" transform="rotate(6 34.3 23.2)" fill="#D9C9AF"/>
+  <ellipse cx="38.7" cy="26.1" rx="2.2" ry="3" transform="rotate(18 38.7 26.1)" fill="#D9C9AF"/>
+  <path
+    d="M32 28.4C28.5 28.4 25.8 31.5 26.4 34.6C26.9 37 29 37.8 31 37.4C31.6 37.3 32.4 37.3 33 37.4C35 37.8 37.1 37 37.6 34.6C38.2 31.5 35.5 28.4 32 28.4Z"
+    fill="#D9C9AF"
+  />
 </svg>

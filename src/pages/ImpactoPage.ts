@@ -4,12 +4,12 @@ export function renderImpactoPage(period: 'historico' | '2026'): string {
   const is2026 = period === '2026';
 
   return `
-    <section class="page-hero">
+    <section class="page-hero page-hero--editorial">
       <div class="container">
-        <span class="eyebrow">Indicadores verificables · Cero cifras inventadas</span>
+        <span class="eyebrow">Indicadores verificables · Sin cifras ficticias</span>
         <h1>Nuestro impacto</h1>
         <p class="lead">
-          Este tablero muestra exclusivamente mínimos respaldados por documentación pública. Los indicadores sin registro histórico consolidado permanecen identificados como pendientes de validación con Huella Viva.
+          Un tablero concebido para medir el alcance real del trabajo de Huella Viva con total rigor. Mientras concluye la consolidación con el equipo, presentamos exclusivamente mínimos respaldados por fuentes independientes.
         </p>
       </div>
     </section>
@@ -30,50 +30,38 @@ export function renderImpactoPage(period: 'historico' | '2026'): string {
           </span>
         </div>
 
-        <h2 style="margin-bottom:1rem;">Mínimos verificados externamente</h2>
-        <div class="grid-3" style="margin-bottom:2rem;">
+        <h2 style="margin-bottom:1.1rem;">Mínimos respaldados en fuentes públicas</h2>
+        <div class="grid-3" style="margin-bottom:2.5rem;">
           <article class="kpi">
-            <div class="badge-row" style="margin-bottom:0.6rem;">${renderEvidenceBadge('EV-009 · EV-012', 'A')}</div>
             <div class="kpi__value">${is2026 ? '2 plazas' : '2 ciclos'}</div>
             <div class="kpi__label">${is2026 ? 'Plazas anuales ofertadas en weltwärts' : 'Ciclos internacionales ofertados (2026/27 y 2027/28)'}</div>
-            <p class="kpi__note">Plazas anunciadas en portales oficiales de IB y weltwärts. No equivale a voluntariados ya concluidos.</p>
+            <p class="kpi__note">Plazas anunciadas en portales oficiales de IB y weltwärts; diferenciadas de voluntariados concluidos.</p>
+            <details class="evidence-details"><summary>Respaldo</summary>${renderEvidenceBadge('EV-009 · EV-012', 'A')}</details>
           </article>
 
           <article class="kpi">
-            <div class="badge-row" style="margin-bottom:0.6rem;">${renderEvidenceBadge('EV-008', 'A')}</div>
             <div class="kpi__value">1 feria</div>
-            <div class="kpi__label">Feria «Animal Fest» anunciada en prensa</div>
+            <div class="kpi__label">Feria «Animal Fest» difundida en prensa</div>
             <p class="kpi__note">Convocatoria publicada en Diario La Hora Tungurahua (abril 2026). Balance final pendiente de confirmación.</p>
+            <details class="evidence-details"><summary>Respaldo</summary>${renderEvidenceBadge('EV-008', 'A')}</details>
           </article>
 
           <article class="kpi">
-            <div class="badge-row" style="margin-bottom:0.6rem;">${renderEvidenceBadge('EV-004 · EV-011', 'A')}</div>
             <div class="kpi__value">1 refugio</div>
             <div class="kpi__label">Refugio propio en Baños de Agua Santa</div>
-            <p class="kpi__note">Operación documentada por fuentes externas; capacidad instalada y censo actual pendientes de validación.</p>
+            <p class="kpi__note">Operación documentada por fuentes externas; capacidad y censo actual pendientes de validación.</p>
+            <details class="evidence-details"><summary>Respaldo</summary>${renderEvidenceBadge('EV-004 · EV-011', 'A')}</details>
           </article>
         </div>
 
-        <h2 style="margin-bottom:1rem;">Indicadores pendientes de consolidación institucional</h2>
-        <div class="grid-3">
-          ${[
-            'Animales rescatados (total histórico y anual)',
-            'Adopciones concretadas y verificadas',
-            'Animales actualmente bajo cuidado',
-            'Esterilizaciones realizadas',
-            'Atenciones veterinarias documentadas',
-            'Campañas educativas y voluntarios locales'
-          ]
-            .map(
-              (label) => `
-              <article class="kpi" style="background:var(--bg-sand);">
-                <div class="badge-row" style="margin-bottom:0.5rem;">${renderEvidenceBadge('Pendiente', 'D', 'Pendiente de consolidación')}</div>
-                <div class="kpi__value" style="font-size:1.5rem;color:var(--ink-muted);">Por validar</div>
-                <div class="kpi__label">${label}</div>
-                <p class="kpi__note">Se calculará automáticamente a partir de registros reales aprobados por Huella Viva.</p>
-              </article>`
-            )
-            .join('')}
+        <div class="card card--sand">
+          <h2 style="font-size:1.55rem;margin-bottom:0.35rem;">Indicadores preparados para consolidación real</h2>
+          <p>
+            Los contadores de <strong>animales rescatados</strong>, <strong>adopciones confirmadas</strong>, <strong>animales bajo cuidado actual</strong>, <strong>esterilizaciones</strong>, <strong>atenciones veterinarias</strong> y <strong>campañas educativas</strong> se mostrarán aquí únicamente cuando provengan de los registros validados por Huella Viva. No publicamos estimaciones ni cifras ilustrativas como impacto real.
+          </p>
+          <div class="btn-group" style="margin-top:0.25rem;">
+            <a class="btn btn--outline btn--sm" href="#/transparencia">Ver modelo de transparencia</a>
+          </div>
         </div>
       </div>
     </section>

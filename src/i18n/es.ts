@@ -98,16 +98,16 @@ export const ES: PreviewDictionary = {
     skipToContent: 'Saltar al contenido principal'
   },
   hero: {
-    eyebrow: 'Baños de Agua Santa · Tungurahua, Ecuador',
-    title: 'Huella Viva Baños',
-    motto: '«Cada vida merece una oportunidad.»',
-    mottoNote: 'Lema, paleta y emblema provisionales — pendientes de aprobación institucional.',
-    lead: 'Iniciativa local dedicada al rescate, cuidado en refugio, recuperación veterinaria, adopción responsable y educación sobre bienestar animal en el cantón Baños de Agua Santa.',
-    ctaAdopt: 'Explorar adopciones (ejemplo)',
-    ctaSim: 'Probar simulación móvil',
+    eyebrow: 'Huella Viva · Baños de Agua Santa, Tungurahua',
+    title: 'Cada vida merece una oportunidad.',
+    motto: 'Huella Viva Baños. Respeto y amor por todos los animales.',
+    mottoNote: 'Propuesta de dirección artística e identidad visual preliminar — pendiente de aprobación institucional.',
+    lead: 'Acompañamos con dignidad el rescate, la recuperación y la adopción responsable de animales en Baños de Agua Santa, construyendo una comunidad más consciente y solidaria.',
+    ctaAdopt: 'Adopta responsablemente',
+    ctaSim: 'Conoce nuestra labor',
     ctaVol: 'Voluntariado internacional',
-    frameTitle: 'Espacio reservado para fotografía documental autorizada',
-    frameCaption: 'Por respeto ético y derechos de imagen, ninguna fotografía real se incluye sin autorización escrita previa de Huella Viva.'
+    frameTitle: 'Imagen ilustrativa de dirección artística',
+    frameCaption: 'Espacio reservado para fotografía documental autorizada de Huella Viva Baños.'
   },
   intlPage: {
     eyebrow: 'Cooperación internacional · Alemania — Ecuador',

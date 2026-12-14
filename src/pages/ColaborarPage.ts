@@ -3,21 +3,22 @@ import { escapeHtml } from '../lib/html';
 
 export function renderColaborarPage(): string {
   return `
-    <section class="page-hero">
+    <section class="page-hero page-hero--photo">
+      <img class="page-hero__bg" src="./assets/illustrative/compromiso_adopcion_ilustrativo.webp" alt="" loading="eager" decoding="async" />
       <div class="container">
-        <span class="eyebrow">Modalidades de apoyo · Donaciones deshabilitadas en vista previa</span>
+        <span class="eyebrow">Participación comunitaria · Donaciones bloqueadas en vista previa</span>
         <h1>Cómo colaborar</h1>
         <p class="lead">
-          Arquitectura prevista para canalizar el apoyo comunitario e institucional a Huella Viva Baños. En esta versión preliminar todas las funciones de donación, cuentas bancarias y formularios de envío de datos permanecen estrictamente deshabilitadas.
+          El bienestar animal se sostiene con la suma de pequeñas acciones. Conoce las distintas modalidades previstas para apoyar a Huella Viva una vez validados los canales oficiales.
         </p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="notice notice--warn" style="margin-bottom:1.75rem;">
-          <strong>Donaciones y pagos deshabilitados:</strong>
-          Esta vista previa ilustrativa no muestra cuentas bancarias, no integra pasarelas de pago ni recopila datos de donantes o voluntarios. Ningún mecanismo de recaudación se activará sin autorización expresa y verificada de Huella Viva.
+        <div class="notice notice--warn" style="margin-bottom:2rem;">
+          <strong>Donaciones económicas y formularios deshabilitados:</strong>
+          Esta vista previa ilustrativa no muestra cuentas bancarias, no integra pasarelas de pago ni recopila datos personales. Ningún mecanismo de recaudación se activará sin autorización expresa de Huella Viva.
         </div>
 
         <div class="grid-2">
@@ -29,7 +30,7 @@ export function renderColaborarPage(): string {
                   ${mod.isIntl ? 'Canal internacional documentado' : 'Deshabilitado hasta validación'}
                 </span>
               </div>
-              <h2>${escapeHtml(mod.titulo)}</h2>
+              <h2 style="font-size:1.5rem;margin-bottom:0.25rem;">${escapeHtml(mod.titulo)}</h2>
               <p>${escapeHtml(mod.descripcion)}</p>
               <div style="margin-top:auto;padding-top:0.5rem;">
                 ${

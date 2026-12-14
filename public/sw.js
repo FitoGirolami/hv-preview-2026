@@ -2,7 +2,7 @@
  * Estrategia network-first para evitar servir versiones obsoletas
  * y sin interferir con otros proyectos en fitogirolami.github.io.
  */
-const CACHE_NAME = 'hv-preview-2026-v1';
+const CACHE_NAME = 'hv-preview-2026-v2';
 const SCOPE_PREFIX = '/hv-preview-2026/';
 
 self.addEventListener('install', () => {

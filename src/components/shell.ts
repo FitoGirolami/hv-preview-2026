@@ -65,7 +65,7 @@ export function renderShell(currentPath: string, locale: Locale, mainHtml: strin
           <span>${escapeHtml(t.previewBanner.text)}</span>
         </div>
         <div class="preprod-banner__actions">
-          <a href="#/simulacion-panel" style="color:#FAF8F4;font-weight:600;white-space:nowrap;">${escapeHtml(t.previewBanner.simLink)}</a>
+          <a href="#/simulacion-panel" style="color:#F5F2E9;font-weight:600;white-space:nowrap;">${escapeHtml(t.previewBanner.simLink)}</a>
         </div>
       </div>
     </div>
@@ -73,10 +73,16 @@ export function renderShell(currentPath: string, locale: Locale, mainHtml: strin
     <header class="site-header">
       <div class="container site-header__bar">
         <a class="brand" href="#/" aria-label="Huella Viva Baños — Inicio">
-          <img class="brand__mark" src="./icon.svg" alt="" width="38" height="38" />
+          <img
+            class="brand__mark"
+            src="./assets/branding/huella-viva-emblema-editorial.svg"
+            alt=""
+            width="44"
+            height="44"
+          />
           <span class="brand__text">
-            <span class="brand__name">Huella Viva Baños</span>
-            <span class="brand__loc">Baños de Agua Santa · Ecuador</span>
+            <span class="brand__name">Huella Viva</span>
+            <span class="brand__loc">Baños de Agua Santa</span>
           </span>
         </a>
 
@@ -105,7 +111,7 @@ export function renderShell(currentPath: string, locale: Locale, mainHtml: strin
         <div class="container">
           <div class="mobile-drawer__grid">
             ${allDrawerLinks}
-            <a href="#/simulacion-panel" ${currentPath === '/simulacion-panel' ? 'aria-current="page"' : ''} style="font-weight:700;color:var(--terracotta);">
+            <a href="#/simulacion-panel" ${currentPath === '/simulacion-panel' ? 'aria-current="page"' : ''} style="font-weight:700;color:var(--turquoise);">
               ${escapeHtml(t.nav.simulacion)}
             </a>
           </div>
@@ -123,12 +129,21 @@ export function renderShell(currentPath: string, locale: Locale, mainHtml: strin
       <div class="container">
         <div class="footer-grid">
           <div>
-            <h3>Huella Viva Baños</h3>
+            <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:0.9rem;">
+              <img src="./assets/branding/huella-viva-emblema-editorial.svg" alt="" width="40" height="40" style="border-radius:10px;" />
+              <div>
+                <h3 style="margin:0;font-size:1.35rem;">Huella Viva</h3>
+                <span style="font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:#D9C9AF;">Baños de Agua Santa</span>
+              </div>
+            </div>
+            <p style="font-family:var(--font-serif);font-style:italic;font-size:1.05rem;color:#F5F2E9;margin-bottom:0.65rem;">
+              «Respeto y amor por todos los animales.»
+            </p>
             <p>${escapeHtml(t.footer.about)}</p>
-            <p style="font-size:0.8rem;color:#D7C6AA;">${escapeHtml(t.footer.provisional)}</p>
+            <p style="font-size:0.78rem;color:#D9C9AF;">${escapeHtml(t.footer.provisional)}</p>
           </div>
           <div>
-            <h4>Secciones</h4>
+            <h4>Institucional</h4>
             <ul class="footer-links">
               <li><a href="#/nuestra-historia">${escapeHtml(t.nav.historia)}</a></li>
               <li><a href="#/quienes-somos">${escapeHtml(t.nav.quienes)}</a></li>
@@ -138,7 +153,7 @@ export function renderShell(currentPath: string, locale: Locale, mainHtml: strin
             </ul>
           </div>
           <div>
-            <h4>Transparencia y cooperación</h4>
+            <h4>Impacto y cooperación</h4>
             <ul class="footer-links">
               <li><a href="#/nuestro-impacto">${escapeHtml(t.nav.impacto)}</a></li>
               <li><a href="#/transparencia">${escapeHtml(t.nav.transparencia)}</a></li>
@@ -147,7 +162,7 @@ export function renderShell(currentPath: string, locale: Locale, mainHtml: strin
             </ul>
           </div>
           <div>
-            <h4>Demostración</h4>
+            <h4>Participación</h4>
             <ul class="footer-links">
               <li><a href="#/como-colaborar">${escapeHtml(t.nav.colaborar)}</a></li>
               <li><a href="#/contacto">${escapeHtml(t.nav.contacto)}</a></li>
@@ -156,7 +171,7 @@ export function renderShell(currentPath: string, locale: Locale, mainHtml: strin
           </div>
         </div>
         <div class="footer-bottom">
-          <div>Baños de Agua Santa, Tungurahua, Ecuador · Prototipo ilustrativo provisional (v0.1.0-preview)</div>
+          <div>Baños de Agua Santa, Tungurahua, Ecuador · Propuesta visual y editorial preliminar (pendiente de aprobación institucional)</div>
           <div>${escapeHtml(t.footer.rightsNote)}</div>
         </div>
       </div>

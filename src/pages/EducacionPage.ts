@@ -20,12 +20,12 @@ export function renderEducacionPage(selectedTopic: string): string {
       : EDUCATION_ARTICLES.filter((a) => a.tema === selectedTopic);
 
   return `
-    <section class="page-hero">
+    <section class="page-hero page-hero--editorial">
       <div class="container">
-        <span class="eyebrow">Biblioteca ciudadana de bienestar animal</span>
-        <h1>Educación y bienestar animal</h1>
+        <span class="eyebrow">Biblioteca ciudadana · Bienestar animal</span>
+        <h1>Educación para convivir mejor</h1>
         <p class="lead">
-          Guías informativas sobre tenencia responsable, convivencia en Baños de Agua Santa, prevención del maltrato y normativa cantonal. Los contenidos veterinarios y jurídicos indican expresamente su requisito de revisión profesional.
+          Guías prácticas sobre tenencia responsable, prevención del abandono, esterilización y convivencia respetuosa en Baños de Agua Santa. Las orientaciones veterinarias y jurídicas indican su requisito de revisión profesional.
         </p>
       </div>
     </section>
@@ -58,18 +58,19 @@ export function renderEducacionPage(selectedTopic: string): string {
                   <span class="badge badge--neutral">${escapeHtml(TOPIC_LABELS[art.tema] ?? art.tema)}</span>
                   ${
                     art.requiere_revision_profesional === 'veterinaria'
-                      ? '<span class="badge badge--warn">Pendiente revisión veterinaria</span>'
+                      ? '<span class="badge badge--warn">Revisión veterinaria pendiente</span>'
                       : art.requiere_revision_profesional === 'juridica'
-                      ? '<span class="badge badge--warn">Pendiente revisión jurídica</span>'
+                      ? '<span class="badge badge--warn">Revisión jurídica pendiente</span>'
                       : '<span class="badge badge--ok">Orientación ciudadana</span>'
                   }
                 </div>
-                <h2>${escapeHtml(art.titulo)}</h2>
-                <p><strong>${escapeHtml(art.resumen)}</strong></p>
+                <h2 style="font-size:1.5rem;margin-bottom:0.25rem;">${escapeHtml(art.titulo)}</h2>
+                <p style="font-weight:500;color:var(--forest);">${escapeHtml(art.resumen)}</p>
                 ${art.contenido.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
-                <p style="font-size:0.8rem;color:var(--ink-muted);margin:auto 0 0;">
-                  <strong>Fuentes referenciales:</strong> ${escapeHtml(art.fuentes.join(' · '))}
-                </p>
+                <details class="evidence-details">
+                  <summary>Fuentes referenciales</summary>
+                  <p style="margin:0;">${escapeHtml(art.fuentes.join(' · '))}</p>
+                </details>
               </article>`
             )
             .join('')}

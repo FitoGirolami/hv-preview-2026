@@ -18,21 +18,21 @@ export function renderTransparenciaPage(): string {
   const maxCat = Math.max(1, ...catEntries.map(([, v]) => v));
 
   return `
-    <section class="page-hero">
+    <section class="page-hero page-hero--editorial">
       <div class="container">
-        <span class="eyebrow">Portal demostrativo de rendición de cuentas</span>
-        <h1>Transparencia</h1>
+        <span class="eyebrow">Transparencia y rendición de cuentas</span>
+        <h1>La confianza se construye con hechos.</h1>
         <p class="lead">
-          Modelo de portal público para publicar informes mensuales y anuales con ingresos agrupados, gastos por categoría y donaciones en especie, resguardando siempre la privacidad de donantes y adoptantes.
+          Portal preparado para publicar balances mensuales y anuales con ingresos agrupados, distribución de gastos por cuidado animal y donaciones en especie, protegiendo siempre los datos personales de donantes y adoptantes.
         </p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="notice notice--warn" style="margin-bottom:1.5rem;">
+        <div class="notice notice--warn" style="margin-bottom:1.75rem;">
           <strong>EJEMPLO ILUSTRATIVO · CIFRAS FICTICIAS:</strong>
-          Los balances y gráficos mostrados abajo provienen exclusivamente de la simulación temporal de demostración y <strong>no representan ingresos ni gastos reales de Huella Viva</strong>. La ausencia de informes públicos previos no implica irregularidad alguna.
+          Los valores siguientes provienen exclusivamente de la simulación temporal de demostración y <strong>no representan ingresos ni gastos reales de Huella Viva</strong>. La ausencia de informes públicos previos no implica irregularidad alguna.
         </div>
 
         ${
@@ -43,26 +43,26 @@ export function renderTransparenciaPage(): string {
                 <span class="demo-ribbon" style="margin-bottom:0.5rem;">Ejemplo ficticio (${escapeHtml(latest.periodo)})</span>
                 <div class="kpi__value">USD ${latest.ingresos_usd.toFixed(2)}</div>
                 <div class="kpi__label">Ingresos ilustrativos simulados</div>
-                <p class="kpi__note">Aportes agrupados sin exponer datos personales de donantes.</p>
+                <p class="kpi__note">Aportes agrupados sin exponer identidad personal.</p>
               </article>
               <article class="kpi card--demo-watermark">
                 <span class="demo-ribbon" style="margin-bottom:0.5rem;">Ejemplo ficticio (${escapeHtml(latest.periodo)})</span>
                 <div class="kpi__value">USD ${latest.gastos_usd.toFixed(2)}</div>
                 <div class="kpi__label">Gastos ilustrativos simulados</div>
-                <p class="kpi__note">Distribución visual por categoría de cuidado animal.</p>
+                <p class="kpi__note">Clasificados por áreas de bienestar animal.</p>
               </article>
               <article class="kpi card--demo-watermark">
                 <span class="demo-ribbon" style="margin-bottom:0.5rem;">Ejemplo ficticio (${escapeHtml(latest.periodo)})</span>
                 <div class="kpi__value">USD ${(latest.ingresos_usd - latest.gastos_usd).toFixed(2)}</div>
                 <div class="kpi__label">Saldo ilustrativo del período</div>
-                <p class="kpi__note">Calculado automáticamente al generar un informe en la simulación.</p>
+                <p class="kpi__note">Actualizado automáticamente desde la simulación.</p>
               </article>
             </div>
 
             <div class="grid-2" style="margin-bottom:2rem;">
               <article class="card card--demo-watermark">
-                <span class="demo-ribbon">Gráfico ilustrativo · Cifras ficticias</span>
-                <h2>Distribución de gastos por categoría (${escapeHtml(latest.periodo)})</h2>
+                <span class="demo-ribbon" style="align-self:flex-start;">Gráfico ilustrativo · Cifras ficticias</span>
+                <h2 style="font-size:1.55rem;">Distribución de gastos (${escapeHtml(latest.periodo)})</h2>
                 ${
                   catEntries.length === 0
                     ? '<p>Sin gastos registrados en el período simulado.</p>'
@@ -85,19 +85,19 @@ export function renderTransparenciaPage(): string {
               </article>
 
               <article class="card">
-                <span class="badge badge--info">Resumen cualitativo ilustrativo</span>
-                <h2>Donaciones en especie y actividad</h2>
+                <span class="badge badge--info" style="align-self:flex-start;">Resumen cualitativo ilustrativo</span>
+                <h2 style="font-size:1.55rem;">Donaciones en especie y trazabilidad</h2>
                 <p><strong>Donaciones en especie (ejemplo):</strong> ${escapeHtml(latest.donaciones_especie_resumen)}</p>
-                <p><strong>Indicadores simulados del período:</strong> ${latest.animales_simulados} animales en catálogo ilustrativo · ${latest.esterilizaciones_simuladas} con esterilización marcada · ${latest.adopciones_simuladas} adopciones simuladas.</p>
+                <p><strong>Indicadores de sesión:</strong> ${latest.animales_simulados} animales ilustrativos · ${latest.esterilizaciones_simuladas} con esterilización marcada · ${latest.adopciones_simuladas} adopciones simuladas.</p>
                 <p style="font-size:0.84rem;color:var(--ink-muted);margin:0;">
-                  En producción, solo se publicarán informes revisados y aprobados expresamente por la administración de Huella Viva.
+                  En el sitio definitivo solo se publicarán informes aprobados expresamente por Huella Viva.
                 </p>
               </article>
             </div>`
             : ''
         }
 
-        <h2 style="margin-bottom:0.85rem;">Historial de informes ilustrativos generados en esta sesión</h2>
+        <h2 style="font-size:1.55rem;margin-bottom:0.85rem;">Informes ilustrativos en esta sesión</h2>
         <div class="table-wrap">
           <table>
             <thead>
@@ -126,9 +126,9 @@ export function renderTransparenciaPage(): string {
           </table>
         </div>
 
-        <div class="notice notice--info" style="margin-top:1.75rem;">
-          ¿Quieres probar cómo Maggie registra un ingreso, un gasto y genera un nuevo informe mensual en 30 segundos?
-          <a href="#/simulacion-panel" style="font-weight:700;margin-left:0.35rem;">Probar en la simulación móvil →</a>
+        <div class="notice notice--info" style="margin-top:2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem;">
+          <span>¿Quieres probar cómo Maggie registra un gasto y genera el informe mensual desde el teléfono?</span>
+          <a class="btn btn--outline btn--sm" href="#/simulacion-panel">Probar simulación móvil →</a>
         </div>
       </div>
     </section>

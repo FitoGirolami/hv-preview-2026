@@ -1,78 +1,91 @@
-/* Sistema de diseño provisional — Huella Viva Baños
- * Paleta preliminar propuesta (pendiente de aprobación institucional):
- * Verde bosque, verde oliva, arena, blanco cálido y terracota.
- * Contrastes verificados para WCAG 2.2 AA (>= 4.5:1 en texto normal, >= 3:1 en texto grande/UI).
- */
+/* ==========================================================================
+   Huella Viva Baños — Sistema de Diseño Editorial (Fase IV-E)
+   Paleta institucional preliminar (sujeta a aprobación de Huella Viva):
+     - Turquesa institucional:   #075C58
+     - Verde bosque profundo:    #173D35
+     - Marfil cálido:            #F5F2E9
+     - Arena natural:            #D9C9AF
+     - Grafito:                  #28332F
+     - Blanco cálido:            #FCFBF7
+   ========================================================================== */
+
 :root {
-  /* Colores base y superficies */
-  --bg-canvas: #FAF8F4;
-  --bg-surface: #FFFFFF;
-  --bg-sand: #F1EBE1;
-  --bg-sand-deep: #E6DDD0;
-  --bg-forest-tint: #EFF3EE;
-  --bg-terracotta-tint: #FBF1EC;
+  /* Paleta institucional Fase IV-E */
+  --turquoise: #075C58;
+  --turquoise-deep: #054845;
+  --turquoise-tint: #E8F1F0;
+  --forest: #173D35;
+  --forest-deep: #102B25;
+  --ivory: #F5F2E9;
+  --sand: #D9C9AF;
+  --sand-soft: #EDE5D6;
+  --graphite: #28332F;
+  --warm-white: #FCFBF7;
 
-  /* Paleta institucional preliminar */
-  --forest-deep: #1E3526;
-  --forest: #2E4A36;
-  --forest-mid: #3C5E46;
-  --olive: #566841;
-  --olive-light: #7A8D63;
-  --terracotta: #9E4F32;
-  --terracotta-hover: #833F26;
-  --sand-accent: #CBBBA2;
+  /* Alias semánticos */
+  --bg-canvas: var(--ivory);
+  --bg-surface: var(--warm-white);
+  --bg-sand: var(--sand-soft);
+  --bg-sand-deep: var(--sand);
+  --bg-forest-tint: var(--turquoise-tint);
 
-  /* Tintas y bordes */
-  --ink: #1D241F;
-  --ink-secondary: #465048;
-  --ink-muted: #5C665E;
-  --border-subtle: #E4DDD1;
-  --border-strong: #C9BFA9;
+  --ink: var(--graphite);
+  --ink-secondary: #414E49;
+  --ink-muted: #5C6863;
 
-  /* Estados semánticos */
-  --status-ok-bg: #E7F2EA;
-  --status-ok-ink: #1F4E2E;
-  --status-warn-bg: #FBF1E3;
-  --status-warn-ink: #7A4612;
-  --status-info-bg: #EAF0F4;
-  --status-info-ink: #22465D;
-  --status-lock-bg: #F4ECEA;
-  --status-lock-ink: #7D2F23;
+  --olive: var(--turquoise);
+  --olive-light: #3E7B76;
+  --sand-accent: #C7B293;
+  --terracotta: var(--turquoise);
+  --terracotta-hover: var(--turquoise-deep);
+
+  /* Estados editoriales sobrios (sin saturación excesiva) */
+  --status-ok-bg: #E5F0EC;
+  --status-ok-ink: #12453C;
+  --status-warn-bg: #F3EAD9;
+  --status-warn-ink: #5A431B;
+  --status-info-bg: #E7F0F0;
+  --status-info-ink: #075C58;
+  --status-lock-bg: #EAE5DB;
+  --status-lock-ink: #464B48;
+
+  /* Bordes y elevación sutil (sin sombras innecesarias) */
+  --border-subtle: rgba(23, 61, 53, 0.13);
+  --border-strong: rgba(23, 61, 53, 0.26);
+  --shadow-xs: 0 1px 2px rgba(23, 61, 53, 0.05);
+  --shadow-sm: 0 4px 14px rgba(23, 61, 53, 0.06);
+  --shadow-md: 0 10px 28px rgba(23, 61, 53, 0.08);
 
   /* Tipografía editorial */
   --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-  /* Escala tipográfica fluida */
+  /* Escala tipográfica */
   --text-xs: 0.8125rem;
-  --text-sm: 0.9375rem;
-  --text-base: 1.03125rem;
-  --text-lg: 1.1875rem;
-  --text-xl: clamp(1.35rem, 1.8vw, 1.6rem);
-  --text-2xl: clamp(1.85rem, 2.8vw, 2.45rem);
-  --text-3xl: clamp(2.35rem, 4.2vw, 3.6rem);
+  --text-sm: 0.9rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: clamp(1.32rem, 1.9vw, 1.65rem);
+  --text-2xl: clamp(1.75rem, 2.8vw, 2.45rem);
+  --text-3xl: clamp(2.35rem, 4.4vw, 3.65rem);
 
-  /* Espaciado y geometría */
+  /* Espaciado amplio y orden editorial */
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
   --space-4: 1rem;
   --space-5: 1.5rem;
   --space-6: 2rem;
-  --space-8: 3rem;
-  --space-10: 4.5rem;
-  --space-12: 6rem;
+  --space-7: 3rem;
+  --space-8: 4.25rem;
+  --space-9: 5.5rem;
 
   --radius-sm: 6px;
-  --radius-md: 12px;
-  --radius-lg: 20px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
   --radius-pill: 999px;
 
-  --shadow-xs: 0 1px 2px rgba(29, 36, 31, 0.05);
-  --shadow-sm: 0 4px 14px rgba(29, 36, 31, 0.06);
-  --shadow-md: 0 12px 32px rgba(29, 36, 31, 0.08);
-
   --container-max: 1180px;
-  --container-narrow: 820px;
-  --transition: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  --reading-max: 68ch;
+  --transition: 180ms ease;
 }

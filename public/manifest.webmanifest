@@ -5,8 +5,8 @@
   "start_url": "/hv-preview-2026/",
   "scope": "/hv-preview-2026/",
   "display": "standalone",
-  "background_color": "#FAF8F4",
-  "theme_color": "#2E4A36",
+  "background_color": "#F5F2E9",
+  "theme_color": "#075C58",
   "lang": "es",
   "icons": [
     {

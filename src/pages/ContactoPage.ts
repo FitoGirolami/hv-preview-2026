@@ -2,12 +2,12 @@ import { renderEvidenceBadge } from '../components/evidenceBadge';
 
 export function renderContactoPage(): string {
   return `
-    <section class="page-hero">
+    <section class="page-hero page-hero--editorial">
       <div class="container">
-        <span class="eyebrow">Canales confirmados y reserva de validación</span>
+        <span class="eyebrow">Canales institucionales · Veracidad y privacidad</span>
         <h1>Contacto</h1>
         <p class="lead">
-          Por principio de veracidad y privacidad, esta vista previa publica exclusivamente referencias institucionales ya verificadas en fuentes abiertas. Los canales locales directos de Huella Viva se incorporarán únicamente tras confirmación expresa de Maggie.
+          Publicamos únicamente canales confirmados y autorizados. Los datos locales de atención directa de Huella Viva se habilitarán una vez confirmados por Maggie.
         </p>
       </div>
     </section>
@@ -16,22 +16,21 @@ export function renderContactoPage(): string {
       <div class="container">
         <div class="grid-2">
           <article class="card card--locked">
-            <div class="badge-row">${renderEvidenceBadge('Pendiente', 'D', 'Pendiente de confirmación')}</div>
-            <h2>Canales locales de Huella Viva Baños</h2>
+            <span class="badge badge--lock" style="align-self:flex-start;">Pendiente de confirmación institucional</span>
+            <h2 style="font-size:1.55rem;">Atención local en Baños de Agua Santa</h2>
             <p>
-              <strong>Ubicación territorial:</strong> Baños de Agua Santa, provincia de Tungurahua, Ecuador.
+              <strong>Territorio:</strong> Cantón Baños de Agua Santa, provincia de Tungurahua, Ecuador.
             </p>
             <p>
-              Teléfono / WhatsApp institucional, correo electrónico oficial, redes sociales confirmadas y horarios de atención se habilitarán únicamente cuando Maggie autorice su publicación.
+              Teléfono / WhatsApp oficial, correo institucional, redes verificadas y horarios de atención se publicarán únicamente tras autorización expresa de Maggie.
             </p>
             <div class="notice notice--info" style="margin:0;">
-              <strong>Sin envío de datos personales:</strong> Esta vista previa no incluye formularios de contacto que recopilen o transmitan información personal.
+              <strong>Protección de datos:</strong> Esta vista previa no incluye formularios que recopilen o transmitan información personal.
             </div>
           </article>
 
           <article class="card card--accent">
-            <div class="badge-row">${renderEvidenceBadge('EV-011 · EV-012', 'A')}</div>
-            <h2>Voluntariado internacional (IB Volunteers Nürnberg)</h2>
+            <h2 style="font-size:1.55rem;">Voluntariado internacional (IB Volunteers Nürnberg)</h2>
             <p>
               Para postulantes residentes en Alemania interesados en las plazas ofertadas dentro del programa <strong>weltwärts</strong> (IDs 224066 y 224067; código IB FA_220):
             </p>
@@ -40,7 +39,11 @@ export function renderContactoPage(): string {
               <li><strong>Dirección:</strong> Schanzäckerstraße 10, 90443 Nürnberg, Alemania</li>
               <li><strong>Coordinación Ecuador:</strong> Elena Gröpel · Tel. +49 911 9453672</li>
             </ul>
-            <div style="margin-top:auto;">
+            <details class="evidence-details" style="margin-bottom:0.5rem;">
+              <summary>Respaldo documental</summary>
+              ${renderEvidenceBadge('EV-011 · EV-012', 'A')}
+            </details>
+            <div>
               <a
                 class="btn btn--outline btn--sm"
                 href="https://www.ib-freiwilligendienste.de/einsatzstelle/FA_220"
