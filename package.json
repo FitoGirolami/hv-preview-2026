@@ -1,0 +1,17 @@
+{
+  "name": "hv-preview-2026",
+  "private": true,
+  "version": "0.1.0-preview",
+  "description": "Versión preliminar de demostración pública (solo prototipo ilustrativo) de Huella Viva Baños para GitHub Pages",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4174"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}

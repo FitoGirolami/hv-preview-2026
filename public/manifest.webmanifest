@@ -1,0 +1,19 @@
+{
+  "name": "Huella Viva — Vista previa",
+  "short_name": "HV Preview",
+  "description": "Versión preliminar de demostración ilustrativa de Huella Viva Baños.",
+  "start_url": "/hv-preview-2026/",
+  "scope": "/hv-preview-2026/",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#2E4A36",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/hv-preview-2026/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

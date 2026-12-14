@@ -1,0 +1,78 @@
+/* Sistema de diseño provisional — Huella Viva Baños
+ * Paleta preliminar propuesta (pendiente de aprobación institucional):
+ * Verde bosque, verde oliva, arena, blanco cálido y terracota.
+ * Contrastes verificados para WCAG 2.2 AA (>= 4.5:1 en texto normal, >= 3:1 en texto grande/UI).
+ */
+:root {
+  /* Colores base y superficies */
+  --bg-canvas: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-sand: #F1EBE1;
+  --bg-sand-deep: #E6DDD0;
+  --bg-forest-tint: #EFF3EE;
+  --bg-terracotta-tint: #FBF1EC;
+
+  /* Paleta institucional preliminar */
+  --forest-deep: #1E3526;
+  --forest: #2E4A36;
+  --forest-mid: #3C5E46;
+  --olive: #566841;
+  --olive-light: #7A8D63;
+  --terracotta: #9E4F32;
+  --terracotta-hover: #833F26;
+  --sand-accent: #CBBBA2;
+
+  /* Tintas y bordes */
+  --ink: #1D241F;
+  --ink-secondary: #465048;
+  --ink-muted: #5C665E;
+  --border-subtle: #E4DDD1;
+  --border-strong: #C9BFA9;
+
+  /* Estados semánticos */
+  --status-ok-bg: #E7F2EA;
+  --status-ok-ink: #1F4E2E;
+  --status-warn-bg: #FBF1E3;
+  --status-warn-ink: #7A4612;
+  --status-info-bg: #EAF0F4;
+  --status-info-ink: #22465D;
+  --status-lock-bg: #F4ECEA;
+  --status-lock-ink: #7D2F23;
+
+  /* Tipografía editorial */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Escala tipográfica fluida */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.03125rem;
+  --text-lg: 1.1875rem;
+  --text-xl: clamp(1.35rem, 1.8vw, 1.6rem);
+  --text-2xl: clamp(1.85rem, 2.8vw, 2.45rem);
+  --text-3xl: clamp(2.35rem, 4.2vw, 3.6rem);
+
+  /* Espaciado y geometría */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4.5rem;
+  --space-12: 6rem;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(29, 36, 31, 0.05);
+  --shadow-sm: 0 4px 14px rgba(29, 36, 31, 0.06);
+  --shadow-md: 0 12px 32px rgba(29, 36, 31, 0.08);
+
+  --container-max: 1180px;
+  --container-narrow: 820px;
+  --transition: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
