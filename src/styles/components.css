@@ -854,3 +854,54 @@ th {
   .hero-editorial__title { font-size: clamp(2.65rem,10vw,3.8rem); }
   .hero-editorial__caption .container { padding-inline: 1.25rem; }
 }
+
+/* Huella Viva: identidad comunitaria, inspirada en sus piezas gráficas */
+:root {
+ --turquoise:#087b7b; --turquoise-deep:#075c58; --turquoise-tint:#e0f3ee;
+ --forest:#16483e; --forest-deep:#123d35; --ivory:#f7f0e6;
+ --warm-white:#fffdf8; --sand:#e8d7bb; --sand-soft:#f7ecdc;
+ --graphite:#2f3a37; --hv-gold:#f2c94c; --hv-coral:#f2b7b3; --hv-leaf:#9dcb8b;
+}
+body { background:var(--warm-white); }
+h1,h2,h3 { letter-spacing:-.025em; }
+.site-header { background:#fffdf8; }
+.site-header__bar { min-height:88px; }
+.brand__wordmark { width:clamp(160px,19vw,228px); height:auto; flex-shrink:0; }
+.primary-nav a { border-radius:999px; }
+.btn { border-radius:999px; }
+.btn--primary { background:var(--turquoise-deep); }
+.btn--primary:hover { background:var(--forest); }
+.hero-editorial { background:var(--ivory); }
+.hero-editorial__media { border-radius:0 0 0 58px; overflow:hidden; }
+.hero-editorial__title { font-size:clamp(2.7rem,4.8vw,4.5rem); line-height:1.04; }
+.hero-editorial__eyebrow::before { width:22px; height:5px; border-radius:8px; background:var(--hv-gold); }
+.hero-editorial__sub { font-weight:600; color:var(--turquoise-deep); }
+.hero-editorial__content .btn-group { gap:.65rem; }
+.hero-editorial__caption { font-size:.72rem; }
+.section--sand { background:#f7ecdc; }
+.section--surface { background:#fffdf8; }
+.section--forest { background:#075c58; }
+.section--forest .eyebrow { color:#ffdf79; }
+.section-header .eyebrow { border-bottom:0; background:#e0f3ee; padding:.35rem .75rem; border-radius:999px; }
+.editorial-card,.animal-card,.photo-figure { border-radius:22px; border-color:#e4dcd0; }
+.editorial-card__body,.animal-card__body { padding:1.4rem; }
+.editorial-card__tag { border-radius:999px; background:#075c58; }
+.animal-card__status { background:#e0f3ee; border-color:#a6d8c9; }
+.grid-3 > .editorial-card:nth-child(2) .editorial-card__body { background:#fff7f3; }
+.grid-3 > .editorial-card:nth-child(3) .editorial-card__body { background:#f3f8ed; }
+.motto-band { background:#f8e5dc; border-color:#e6a6a1; border-radius:14px; }
+.kpi { border-radius:18px; }
+.page-hero { background:#e0f3ee; }
+.page-hero--photo { background:#123d35; }
+.page-hero--editorial { background:#fffdf8; }
+.site-footer { background:#075c58; border-top:5px solid #f2c94c; }
+.preprod-banner { background:#123d35; }
+@media(min-width:1080px) and (max-width:1250px) { .primary-nav a { padding-inline:.42rem; font-size:.79rem; } }
+@media(max-width:760px) {
+ .site-header__bar { min-height:70px; gap:.5rem; }
+ .brand__wordmark { width:145px; }
+ .hero-editorial__media { border-radius:0 0 32px 32px; }
+ .hero-editorial__title { font-size:clamp(2.6rem,10vw,3.6rem); }
+ .hero-editorial > div:last-child > .container { padding-top:1.7rem; }
+}
+@media(max-width:355px) { .brand__wordmark { width:115px; } .lang-btn {padding-inline:.35rem;} .menu-toggle {width:36px;} }

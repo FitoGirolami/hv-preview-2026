@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-label="Huella Viva, Baños de Agua Santa — propuesta gráfica">
+<g fill="none" stroke="#124c44" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M48 80C22 60 9 44 13 28c4-18 25-21 35-4 10-17 31-14 35 4 4 16-9 32-35 52Z"/></g>
+<g fill="#124c44"><ellipse cx="34" cy="38" rx="5" ry="7" transform="rotate(-25 34 38)"/><ellipse cx="45" cy="31" rx="5" ry="7"/><ellipse cx="57" cy="33" rx="5" ry="7" transform="rotate(15 57 33)"/><ellipse cx="66" cy="43" rx="5" ry="7" transform="rotate(30 66 43)"/><path d="M48 43c-8 0-8 7-13 11-7 8 1 15 8 11 4-2 6-2 10 0 8 4 15-4 8-11-5-4-5-11-13-11Z"/></g>
+<text x="96" y="52" font-family="Georgia,serif" font-size="43" font-weight="bold" font-style="italic" fill="#123d35" letter-spacing="-2">Huella <tspan fill="#087e7e">Viva</tspan></text>
+<text x="99" y="76" font-family="Arial,sans-serif" font-size="12" font-weight="bold" letter-spacing="2" fill="#28332f">BAÑOS DE AGUA SANTA</text>
+<path d="M105 87q67-12 151 1-79-5-151 2Z" fill="#0b8d8a"/>
+</svg>

@@ -73,17 +73,7 @@ export function renderShell(currentPath: string, locale: Locale, mainHtml: strin
     <header class="site-header">
       <div class="container site-header__bar">
         <a class="brand" href="#/" aria-label="Huella Viva Baños — Inicio">
-          <img
-            class="brand__mark"
-            src="./assets/branding/huella-viva-emblema-editorial.svg"
-            alt=""
-            width="44"
-            height="44"
-          />
-          <span class="brand__text">
-            <span class="brand__name">Huella Viva</span>
-            <span class="brand__loc">Baños de Agua Santa</span>
-          </span>
+          <img class="brand__wordmark" src="./assets/branding/huella-viva-wordmark.svg" alt="Huella Viva — Baños de Agua Santa" width="228" height="76" />
         </a>
 
         <nav class="primary-nav" aria-label="Navegación principal">

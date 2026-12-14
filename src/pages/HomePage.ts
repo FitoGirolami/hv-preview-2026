@@ -127,7 +127,7 @@ export function renderHomePage(locale: Locale): string {
       <div class="container">
         <div class="section-header">
           <span class="eyebrow">Nuestro compromiso</span>
-          <h2>Tres pilares de acompañamiento digno</h2>
+          <h2>Rescatamos, cuidamos y buscamos hogares</h2>
           <p class="lead">Cada etapa busca proteger la vida y preparar un futuro estable para los animales del cantón.</p>
         </div>
 
@@ -162,7 +162,7 @@ export function renderHomePage(locale: Locale): string {
       <div class="container">
         <div class="section-header">
           <span class="eyebrow">Historias que dejan huella</span>
-          <h2>Procesos de recuperación contados con respeto</h2>
+          <h2>Cada historia merece una nueva oportunidad</h2>
           <p class="lead">Ejemplos editoriales claramente identificados que muestran cómo se compartirán los casos reales una vez validados y autorizados por Huella Viva.</p>
         </div>
 
@@ -199,7 +199,7 @@ export function renderHomePage(locale: Locale): string {
       <div class="container">
         <div class="section-header">
           <span class="eyebrow">Nuestro impacto</span>
-          <h2>Resultados verificables, sin cifras inventadas</h2>
+          <h2>Pequeñas acciones, grandes cambios</h2>
           <p class="lead">
             Esta sección está diseñada para mostrar indicadores reales consolidados por Huella Viva. Hasta completar la validación institucional, se presentan únicamente mínimos respaldados en fuentes públicas independientes.
           </p>
@@ -288,7 +288,7 @@ export function renderHomePage(locale: Locale): string {
         <div class="grid-2" style="align-items:center;gap:2.25rem;">
           <div>
             <span class="eyebrow">Participación comunitaria</span>
-            <h2>Muchas formas de acompañar el bienestar animal</h2>
+            <h2>Hay muchas formas de ayudar</h2>
             <p class="lead">
               Adopción responsable, voluntariado, transporte solidario, apoyo veterinario, difusión educativa y donaciones en especie. En esta vista previa preliminar todas las donaciones económicas reales permanecen deshabilitadas.
             </p>
